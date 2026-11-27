@@ -1,3 +1,5 @@
+// Writes the thank-you text to /output/entry.txt, byte for byte (435 bytes).
+// The text is embedded verbatim: do not reflow, reword, or change its line breaks.
 import * as fs from "node:fs";
 
 const text = `You've read a thousand thank-yous today, and most of them were in a hurry.
